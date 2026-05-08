@@ -1,4 +1,4 @@
-dpa-ext-gnomekeyring (6.0.1) unstable; urgency=medium
+dpa-ext-gnomekeyring (6.0.2) unstable; urgency=medium
 
   * fix: 'Empty keyring password' not showing
   * chore(CI): modify PKGBUILD to support OBS
